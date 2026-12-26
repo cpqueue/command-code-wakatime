@@ -25,26 +25,28 @@ The Mod runs in-process (works in interactive TUI, headless `-p`, `--rpc`, and `
 **macOS / Linux:**
 
 ```sh
-cmd mods add -g cpqueue/command-code-wakatime
+cmd mods add -g command-code-wakatime
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-cmdc mods add -g cpqueue/command-code-wakatime
+cmdc mods add -g command-code-wakatime
 ```
 
-To pin a specific release tag:
+You can also install directly from GitHub or pin a specific version:
 
 ```sh
+cmd mods add -g cpqueue/command-code-wakatime
 cmd mods add -g cpqueue/command-code-wakatime@v0.1.0
+cmd mods add -g command-code-wakatime@0.1.0
 ```
 
 Verify registration and inspect permissions (`cmdc` on Windows):
 
 ```sh
 cmd mods list
-cmd mods inspect ~/.commandcode/mods/.registry/git/cpqueue/command-code-wakatime
+cmd mods inspect ~/.commandcode/mods/.registry/npm/command-code-wakatime
 ```
 
 Inside a session, run `/wakatime` to view the active model token, heartbeats sent, net AI lines, and log path.
