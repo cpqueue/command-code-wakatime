@@ -1,0 +1,39 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/path/to/command-code-wakatime/bin/command-code-wakatime.js\" --background",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/path/to/command-code-wakatime/bin/command-code-wakatime.js\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "read|write|edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/path/to/command-code-wakatime/bin/command-code-wakatime.js\" --background",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

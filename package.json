@@ -1,0 +1,42 @@
+{
+  "name": "command-code-wakatime",
+  "version": "0.1.0",
+  "description": "WakaTime plugin for Command Code CLI and Desktop",
+  "author": "cpqueue",
+  "license": "BSD-3-Clause",
+  "repository": "https://github.com/cpqueue/command-code-wakatime",
+  "homepage": "https://github.com/cpqueue/command-code-wakatime#readme",
+  "bugs": "https://github.com/cpqueue/command-code-wakatime/issues",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin/",
+    "hooks/",
+    "lib/",
+    "mod/",
+    "scripts/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "command-code-wakatime": "bin/command-code-wakatime.js"
+  },
+  "commandcode": {
+    "mods": [
+      "./mod/wakatime.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --check bin/command-code-wakatime.js && node --check lib/edits.js && node --check lib/model.js && node --check lib/wakatime.js && node --test"
+  },
+  "keywords": [
+    "command-code",
+    "cmd-mod",
+    "cmd-mod-hook",
+    "cmd-mod-command",
+    "wakatime",
+    "time-tracking",
+    "ai"
+  ]
+}
